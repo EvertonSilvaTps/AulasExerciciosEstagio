@@ -33,4 +33,3 @@ if ((Trian1 < (Trian2 + Trian3)) && (Trian2 < (Trian1 + Trian3)) && (Trian3 < (T
 }
 else
     Console.WriteLine("Os lados não formam um triângulo");
-Console.ReadKey();
